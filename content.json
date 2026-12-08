@@ -10,7 +10,7 @@
     "name": "Eryn",
     "subtitle": "Live2D Rigger Eryn",
     "intro": "안녕하세요! Live2D 리거 에린 Eryn입니다.\n캐릭터의 개성을 살려 자연스럽고 사랑스러운 움직임을 만들고 있어요.",
-    "video": "images/free_move/fm1.mp4",
+    "video": "images/free_move/fm7.mp4",
     "videoCaption": "Free movement sample",
     "floatLabel": "Every detail\ncomes alive.",
     "status": {
@@ -27,16 +27,16 @@
     "description": "캐릭터 하나하나의 개성을 담아 작업한 Live2D 쇼케이스입니다.",
     "works": [
       {
+        "title": "Angel Gyaru",
+        "illustrator": "Cooing",
+        "rigging": "Eryn",
+        "youtubeUrl": "https://youtu.be/_kCC3AsMIvw"
+      },
+      {
         "title": "Mint Cat Girl",
         "illustrator": "Nae",
         "rigging": "Eryn",
         "youtubeUrl": "https://www.youtube.com/embed/bGxJeHw--hA"
-      },
-      {
-        "title": "요루네 마논",
-        "illustrator": "AKIRA",
-        "rigging": "Eryn",
-        "youtubeUrl": "https://www.youtube.com/embed/Ln7dOj8KfHk"
       },
       {
         "title": "Velvet Rose Vampire",
@@ -52,24 +52,26 @@
       {
         "id": "free",
         "label": "자유 움직임",
-        "description": "전체적인 움직임과 캐릭터의 자연스러운 반응을 볼 수 있어요.",
+        "description": "전체적인 움직임과 캐릭터의 자연스러운 반응을 볼 수 있습니다.",
         "videos": [
-          {"src": "images/free_move/fm1.mp4", "title": "자유 움직임 01"},
-          {"src": "images/free_move/fm2.mp4", "title": "자유 움직임 02"},
-          {"src": "images/free_move/fm3.mp4", "title": "자유 움직임 03"},
-          {"src": "images/free_move/fm4.mp4", "title": "자유 움직임 04"},
-          {"src": "images/free_move/fm5.mp4", "title": "자유 움직임 05"},
-          {"src": "images/free_move/fm6.mp4", "title": "자유 움직임 06"}
+          {"src": "images/free_move/fm7.mp4", "title": "자유 움직임 01"},
+          {"src": "images/free_move/fm1.mp4", "title": "자유 움직임 02"},
+          {"src": "images/free_move/fm2.mp4", "title": "자유 움직임 03"},
+          {"src": "images/free_move/fm3.mp4", "title": "자유 움직임 04"},
+          {"src": "images/free_move/fm4.mp4", "title": "자유 움직임 05"},
+          {"src": "images/free_move/fm5.mp4", "title": "자유 움직임 06"}
         ]
       },
       {
         "id": "face",
-        "label": "얼굴 표정",
+        "label": "얼굴 디테일",
         "description": "iOS 페이셜 및 VBridger를 활용한 섬세한 얼굴 움직임입니다.",
         "videos": [
+          {"src": "images/face_detail/fd6.mp4", "title": "얼굴 표정 01"},
           {"src": "images/face_detail/fd1.mp4", "title": "얼굴 표정 01"},
           {"src": "images/face_detail/fd2.mp4", "title": "얼굴 표정 02"},
-          {"src": "images/face_detail/fd3.mp4", "title": "얼굴 표정 03"}
+          {"src": "images/face_detail/fd3.mp4", "title": "얼굴 표정 03"},
+          {"src": "images/face_detail/fd5.mp4", "title": "안경 움직임"}
         ]
       },
       {
@@ -77,9 +79,10 @@
         "label": "물리 디테일",
         "description": "의상과 액세서리의 자연스러운 물리 움직임을 확인할 수 있어요.",
         "videos": [
+          {"src": "images/clothes_detail/cd4.mp4", "title": "리본 & 치마"},
           {"src": "images/clothes_detail/cd1.mp4", "title": "가디건 & 치마"},
           {"src": "images/clothes_detail/cd2.mp4", "title": "의상 액세서리"},
-          {"src": "images/clothes_detail/cd3.mp4", "title": "리본 & 치마"}
+          {"src": "images/clothes_detail/cd5.mp4", "title": "게임 패드"}
         ]
       },
       {
@@ -132,33 +135,6 @@
           {"src": "images/sale_models/velvet_rose_vampire/05_hairstyle_toggle.png", "alt": "Velvet Rose Vampire 헤어스타일 변경", "caption": "헤어스타일 변경"},
           {"src": "images/sale_models/velvet_rose_vampire/06_leanout_extra_arm.png", "alt": "Velvet Rose Vampire 몸 앞으로 내밀기와 추가 팔 파츠", "caption": "몸 앞으로 내밀기 · 팔 파츠"}
         ]
-      },
-      {
-        "id": "mint-cat-girl",
-        "title": "Mint Cat Girl",
-        "subtitle": "민트 고양이 소녀 Live2D 모델",
-        "status": "판매 완료",
-        "badge": "1인 한정 판매",
-        "sold": true,
-        "illustrationPrice": 900000,
-        "riggingPrice": 900000,
-        "price": 1800000,
-        "priceNote": "일러스트 + 리깅 SET",
-        "illustrator": "Nae",
-        "rigging": "Eryn",
-        "features": ["VBridger 트래킹 대응", "표정 5종 + 눈 표정 3종", "의상 ON / OFF + 손 교체", "꼬리 기능 + 치비 변환"],
-        "showcaseUrl": "https://youtu.be/bGxJeHw--hA",
-        "actionLabel": "DM으로 구매 문의",
-        "actionUrl": "https://x.com/Eryn0123",
-        "images": [
-          {"src": "images/sale_models/mint_cat_girl/01_cover.png", "alt": "Mint Cat Girl 대표 이미지", "caption": "대표 이미지"},
-          {"src": "images/sale_models/mint_cat_girl/02_expression_preview.png", "alt": "Mint Cat Girl 표정 미리보기", "caption": "표정 미리보기"},
-          {"src": "images/sale_models/mint_cat_girl/03_expression_set_a.png", "alt": "Mint Cat Girl 감정 표정 모음 1", "caption": "감정 표정 01"},
-          {"src": "images/sale_models/mint_cat_girl/04_expression_set_b.png", "alt": "Mint Cat Girl 감정 표정 모음 2", "caption": "감정 표정 02"},
-          {"src": "images/sale_models/mint_cat_girl/05_toggle.png", "alt": "Mint Cat Girl 의상과 손 교체", "caption": "의상 & 손 교체"},
-          {"src": "images/sale_models/mint_cat_girl/06_tail.png", "alt": "Mint Cat Girl 꼬리 움직임", "caption": "꼬리 기능"},
-          {"src": "images/sale_models/mint_cat_girl/07_chibi.png", "alt": "Mint Cat Girl 치비 변환", "caption": "치비 변환"}
-        ]
       }
     ]
   },
@@ -207,9 +183,9 @@
       }
     ],
     "addons": [
-      {"title": "헤어 / 의상", "items": [{"name": "헤어 [단순] 추가", "price": 80000}, {"name": "헤어 [복잡] 추가", "price": 120000}, {"name": "의상 [단순] 추가", "price": 120000}, {"name": "의상 [복잡] 추가", "price": 160000}]},
-      {"title": "표정 / 자세", "items": [{"name": "표정 [단순] 추가", "price": 10000}, {"name": "표정 [애니메이션] 추가", "price": 15000}, {"name": "가치코이 (앞으로 내밀기)", "price": 40000}, {"name": "치비 변환 (SD 변환)", "price": 150000}]},
-      {"title": "iOS 페이셜", "items": [{"name": "볼빵빵", "price": 10000}, {"name": "혀 메롱", "price": 10000}, {"name": "입 X", "price": 10000}, {"name": "VBridger", "price": 60000}]},
+      {"title": "헤어 / 의상", "items": [{"name": "헤어 [단순] 추가", "price": 80000}, {"name": "헤어 [복잡] 추가", "price": 120000}, {"name": "의상 [단순] 추가", "price": 150000}, {"name": "의상 [복잡] 추가", "price": 180000}]},
+      {"title": "표정 / 자세", "items": [{"name": "표정 [단순] 추가", "price": 10000}, {"name": "표정 [애니메이션] 추가", "price": 15000}, {"name": "가치코이 (앞으로 내밀기)", "price": 80000}, {"name": "치비 변환 (SD 변환)", "price": 150000}]},
+      {"title": "iOS 페이셜", "items": [{"name": "볼빵빵", "price": 10000}, {"name": "혀 메롱", "price": 20000}, {"name": "입 X", "price": 10000}, {"name": "VBridger", "price": 60000}]},
       {"title": "파츠 추가", "items": [{"name": "팔 [단순] 파츠", "price": 20000}, {"name": "팔 [복잡] 파츠", "price": 50000}, {"name": "소품 (인형, 가방 등)", "price": 50000}]},
       {"title": "동물 파츠", "items": [{"name": "동물 귀 + 꼬리", "price": 50000}, {"name": "날개", "price": 50000}]},
       {"title": "기타", "items": [{"name": "추가 수정 횟수", "price": 10000}, {"name": "작업 60일 이후 공개", "price": 50000}]}

@@ -254,116 +254,376 @@
     "_설명": "언어별 문구 수정 공간입니다. 원본 한국어는 위 섹션에서, 영어는 en에서, 일본어는 ja에서 수정하세요. 큰 섹션 제목과 리깅 상품명은 영어로 고정하고, 메뉴·클릭하는 버튼·카테고리 탭·세부 설명은 선택한 언어로 표시합니다. 영상 주소·가격·링크는 원본 값을 공유합니다. 배열(categories, videos, items 등)은 원본과 같은 순서를 지켜주세요. 미번역 문구는 원본 한국어가 표시됩니다.",
     "en": {
       "hero": {
-        "intro": "Hello! I'm Eryn, a Live2D rigger.\nI bring out each character's personality through soft, natural, expressive motion.",
-        "event": {"label": "₩100,000 off LD full-body rigging"}
+        "intro": "Hello! I'm Eryn, a Live2D rigger.\nI create natural, charming movements that bring out each character's personality.",
+        "event": {
+          "label": "₩100,000 off LD full-body rigging"
+        }
       },
       "portfolio": {
-        "description": "A collection of Live2D showcases bringing each character's unique charm to life.",
-        "works": [{}, {"title": "Yorune Manon"}, {}]
+        "description": "Live2D showcases crafted to bring out the unique personality of every character.",
+        "works": [
+          {},
+          {},
+          {}
+        ]
       },
       "samples": {
         "categories": [
-          {"label": "Free Movement", "description": "See the full range of natural character movement and reactions.", "videos": [
-            {"title": "Free Movement 01"}, {"title": "Free Movement 02"}, {"title": "Free Movement 03"},
-            {"title": "Free Movement 04"}, {"title": "Free Movement 05"}, {"title": "Free Movement 06"}
-          ]},
-          {"label": "Facial Expressions", "description": "Expressive facial movement using iOS tracking and VBridger.", "videos": [
-            {"title": "Facial Expression 01"}, {"title": "Facial Expression 02"}, {"title": "Facial Expression 03"}
-          ]},
-          {"label": "Physics Details", "description": "Natural physics for outfits and accessories.", "videos": [
-            {"title": "Cardigan & Skirt"}, {"title": "Outfit Accessories"}, {"title": "Ribbon & Skirt"}
-          ]},
-          {"label": "XYZ Motion", "description": "Movement samples along the X, Y and Z axes.", "videos": [
-            {"title": "X-Axis Motion"}, {"title": "Y-Axis Motion"}, {"title": "Z-Axis Motion"}
-          ]},
-          {"label": "Chibi (SD) Transform", "description": "A look at the chibi transformation feature.", "videos": [{"title": "Chibi Transformation"}]}
-        ]
-      },
-      "saleModels": {
-        "description": "Exclusive one-of-a-kind premade models with finished artwork and Live2D rigging. Explore their features and previews.",
-        "items": [
           {
-            "id": "mint-cat-girl", "subtitle": "Mint cat girl Live2D model", "status": "Sold out", "badge": "One-of-a-kind", "priceNote": "Art + Rigging SET",
-            "features": ["VBridger tracking support", "5 expressions + 3 eye expressions", "Outfit ON / OFF + hand switch", "Tail features + chibi transformation"],
-            "actionLabel": "Inquire via DM",
-            "images": [
-              {"alt": "Mint Cat Girl cover art", "caption": "Cover art"},
-              {"alt": "Mint Cat Girl expression preview", "caption": "Expression preview"},
-              {"alt": "Mint Cat Girl expression set 1", "caption": "Expression set 01"},
-              {"alt": "Mint Cat Girl expression set 2", "caption": "Expression set 02"},
-              {"alt": "Mint Cat Girl outfit and hand toggles", "caption": "Outfit & hands"},
-              {"alt": "Mint Cat Girl tail movement", "caption": "Tail features"},
-              {"alt": "Mint Cat Girl chibi transformation", "caption": "Chibi transformation"}
+            "label": "Free Movement",
+            "description": "Explore full-body movement and natural character reactions.",
+            "videos": [
+              {
+                "title": "Free Movement 01"
+              },
+              {
+                "title": "Free Movement 02"
+              },
+              {
+                "title": "Free Movement 03"
+              },
+              {
+                "title": "Free Movement 04"
+              },
+              {
+                "title": "Free Movement 05"
+              },
+              {
+                "title": "Free Movement 06"
+              }
             ]
           },
           {
-            "id": "velvet-rose-vampire", "subtitle": "Noble vampire Live2D model", "status": "Available", "badge": "One-of-a-kind", "priceNote": "Art + Rigging SET",
-            "features": ["VBridger tracking support", "4 expressions + extra facial parts", "2 hairstyles + extra arm parts", "Body lean-forward motion"],
-            "actionLabel": "Inquire via DM",
+            "label": "Facial Details",
+            "description": "Detailed facial movements created using iOS facial tracking and VBridger.",
+            "videos": [
+              {
+                "title": "Facial Expression 01"
+              },
+              {
+                "title": "Facial Expression 01"
+              },
+              {
+                "title": "Facial Expression 02"
+              },
+              {
+                "title": "Facial Expression 03"
+              },
+              {
+                "title": "Glasses Movement"
+              }
+            ]
+          },
+          {
+            "label": "Physics Details",
+            "description": "Explore natural physics-based movement in clothing and accessories.",
+            "videos": [
+              {
+                "title": "Ribbon & Skirt"
+              },
+              {
+                "title": "Cardigan & Skirt"
+              },
+              {
+                "title": "Outfit Accessories"
+              },
+              {
+                "title": "Game Controller"
+              }
+            ]
+          },
+          {
+            "label": "XYZ Movement",
+            "description": "Movement samples along the X, Y, and Z axes.",
+            "videos": [
+              {
+                "title": "X-Axis Movement"
+              },
+              {
+                "title": "Y-Axis Movement"
+              },
+              {
+                "title": "Z-Axis Movement"
+              }
+            ]
+          },
+          {
+            "label": "Chibi (SD) Transformation",
+            "description": "See the chibi transformation feature in action.",
+            "videos": [
+              {
+                "title": "Chibi Transformation"
+              }
+            ]
+          }
+        ]
+      },
+      "saleModels": {
+        "description": "One-of-a-kind premade models with complete illustrations and Live2D rigging. Explore their images and features.",
+        "items": [
+          {
+            "id": "velvet-rose-vampire",
+            "subtitle": "Noble vampire-themed Live2D model",
+            "status": "Available",
+            "badge": "One-of-a-kind · Only 1 available",
+            "priceNote": "Illustration + Rigging SET",
+            "features": [
+              "VBridger tracking support",
+              "4 expressions + extra facial parts",
+              "2 hairstyles + extra arm parts",
+              "Lean-forward body movement"
+            ],
+            "actionLabel": "Inquire about purchasing via DM",
             "images": [
-              {"alt": "Velvet Rose Vampire cover art", "caption": "Cover art"},
-              {"alt": "Velvet Rose Vampire expression preview", "caption": "Expression preview"},
-              {"alt": "Velvet Rose Vampire expression set 1", "caption": "Expression set 01"},
-              {"alt": "Velvet Rose Vampire expression set 2", "caption": "Expression set 02"},
-              {"alt": "Velvet Rose Vampire hairstyle switch", "caption": "Hairstyle switch"},
-              {"alt": "Velvet Rose Vampire lean-forward and extra arm", "caption": "Lean-forward & arm parts"}
+              {
+                "alt": "Velvet Rose Vampire cover image",
+                "caption": "Cover image"
+              },
+              {
+                "alt": "Velvet Rose Vampire expression preview",
+                "caption": "Expression preview"
+              },
+              {
+                "alt": "Velvet Rose Vampire emotion expression set 1",
+                "caption": "Emotion expressions 01"
+              },
+              {
+                "alt": "Velvet Rose Vampire emotion expression set 2",
+                "caption": "Emotion expressions 02"
+              },
+              {
+                "alt": "Velvet Rose Vampire hairstyle change",
+                "caption": "Hairstyle change"
+              },
+              {
+                "alt": "Velvet Rose Vampire lean-forward movement and extra arm parts",
+                "caption": "Lean-forward · Arm parts"
+              }
             ]
           }
         ]
       },
       "pricing": {
-        "description": "Explore the starting prices, included features and optional extras for each rigging package.",
-        "notice": "Prices shown are base rates. Final quotes depend on PSD part separation, complexity and selected add-ons.",
+        "description": "An overview of base prices and included features for each rigging type.",
+        "notice": "The listed prices are base rates. Final quotes may vary depending on PSD part separation, project complexity, and selected add-ons.",
         "plans": [
-          {"name": "LD Full-Body Rigging", "description": "Full, expressive movement throughout the character's body.", "categories": [
-            {"title": "Face / Expressions", "items": ["Blinking + pupil physics", "Eye XY tracking", "Eyebrow movement / angles / deformation", "12-point mouth shapes", "3 basic facial expressions"]},
-            {"title": "Motion / Physics", "items": ["Head XYZ movement and physics", "Body XYZ movement and physics", "Hair physics", "Clothing / accessory physics"]},
-            {"title": "Basic Features", "items": ["Basic breathing", "Basic outfit / accessory ON-OFF toggles"]}
-          ]},
-          {"name": "LD Half-Body Rigging", "description": "Detailed facial expressions and motion focused on the upper body.", "categories": [
-            {"title": "Face / Expressions", "items": ["Blinking + pupil physics", "Eye XY tracking", "Eyebrow movement / angles / deformation", "12-point mouth shapes", "3 basic facial expressions"]},
-            {"title": "Motion / Physics", "items": ["Head XYZ movement and physics", "Body XYZ movement and physics", "Hair physics", "Clothing / accessory physics"]},
-            {"title": "Basic Features", "items": ["Basic breathing", "Basic outfit / accessory ON-OFF toggles"]}
-          ]},
-          {"name": "SD Full-Body Rigging", "description": "Cute, bouncy movement for chibi-style characters.", "categories": [
-            {"title": "Face / Expressions", "items": ["Blinking + pupil physics", "Eye XY tracking", "Eyebrow movement / angles / deformation", "9-point mouth shapes", "3 basic facial expressions"]},
-            {"title": "Motion / Physics", "items": ["Head XYZ movement and physics", "Body XYZ movement and physics", "Hair physics", "Clothing / accessory physics"]}
-          ]}
+          {
+            "name": "LD Full-Body Rigging",
+            "description": "Natural, expressive movement throughout the entire character.",
+            "categories": [
+              {
+                "title": "Face / Expressions",
+                "items": [
+                  "Blinking + pupil physics",
+                  "Eye XY movement",
+                  "Eyebrow up/down, angle, and deformation",
+                  "12-point mouth shapes",
+                  "3 facial expressions"
+                ]
+              },
+              {
+                "title": "Movement / Physics",
+                "items": [
+                  "Head XYZ movement and physics",
+                  "Body XYZ movement and physics",
+                  "Hair physics",
+                  "Clothing / accessory physics"
+                ]
+              },
+              {
+                "title": "Basic Features",
+                "items": [
+                  "Basic breathing",
+                  "Basic outfit / accessory ON/OFF toggles"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LD Half-Body Rigging",
+            "description": "Detailed expressions and movement focused on the upper body.",
+            "categories": [
+              {
+                "title": "Face / Expressions",
+                "items": [
+                  "Blinking + pupil physics",
+                  "Eye XY movement",
+                  "Eyebrow up/down, angle, and deformation",
+                  "12-point mouth shapes",
+                  "3 facial expressions"
+                ]
+              },
+              {
+                "title": "Movement / Physics",
+                "items": [
+                  "Head XYZ movement and physics",
+                  "Body XYZ movement and physics",
+                  "Hair physics",
+                  "Clothing / accessory physics"
+                ]
+              },
+              {
+                "title": "Basic Features",
+                "items": [
+                  "Basic breathing",
+                  "Basic outfit / accessory ON/OFF toggles"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SD Full-Body Rigging",
+            "description": "Cute, bouncy, soft movements for chibi (SD) characters.",
+            "categories": [
+              {
+                "title": "Face / Expressions",
+                "items": [
+                  "Blinking + pupil physics",
+                  "Eye XY movement",
+                  "Eyebrow up/down, angle, and deformation",
+                  "9-point mouth shapes",
+                  "3 facial expressions"
+                ]
+              },
+              {
+                "title": "Movement / Physics",
+                "items": [
+                  "Head XYZ movement and physics",
+                  "Body XYZ movement and physics",
+                  "Hair physics",
+                  "Clothing / accessory physics"
+                ]
+              }
+            ]
+          }
         ],
         "addons": [
-          {"title": "Hair / Outfits", "items": [{"name": "Extra hairstyle [simple]"}, {"name": "Extra hairstyle [complex]"}, {"name": "Extra outfit [simple]"}, {"name": "Extra outfit [complex]"}]},
-          {"title": "Expressions / Poses", "items": [{"name": "Extra expression [simple]"}, {"name": "Animated expression"}, {"name": "Leaning forward (Gachikoi)"}, {"name": "Chibi (SD) transformation"}]},
-          {"title": "iOS Facial", "items": [{"name": "Cheek puff"}, {"name": "Tongue out"}, {"name": "Mouth X"}, {"name": "VBridger"}]},
-          {"title": "Extra Parts", "items": [{"name": "Extra arm parts [simple]"}, {"name": "Extra arm parts [complex]"}, {"name": "Props (doll, bag, etc.)"}]},
-          {"title": "Animal Parts", "items": [{"name": "Animal ears + tail"}, {"name": "Wings"}]},
-          {"title": "Other", "items": [{"name": "Extra revision round"}, {"name": "Public reveal after 60 days"}]}
+          {
+            "title": "Hair / Outfits",
+            "items": [
+              {
+                "name": "Extra hairstyle [simple]"
+              },
+              {
+                "name": "Extra hairstyle [complex]"
+              },
+              {
+                "name": "Extra outfit [simple]"
+              },
+              {
+                "name": "Extra outfit [complex]"
+              }
+            ]
+          },
+          {
+            "title": "Expressions / Poses",
+            "items": [
+              {
+                "name": "Extra expression [simple]"
+              },
+              {
+                "name": "Extra animated expression"
+              },
+              {
+                "name": "Gachikoi (lean-forward movement)"
+              },
+              {
+                "name": "Chibi (SD) transformation"
+              }
+            ]
+          },
+          {
+            "title": "iOS Facial Tracking",
+            "items": [
+              {
+                "name": "Cheek puff"
+              },
+              {
+                "name": "Tongue out"
+              },
+              {
+                "name": "Mouth X"
+              },
+              {
+                "name": "VBridger"
+              }
+            ]
+          },
+          {
+            "title": "Extra Parts",
+            "items": [
+              {
+                "name": "Extra arm parts [simple]"
+              },
+              {
+                "name": "Extra arm parts [complex]"
+              },
+              {
+                "name": "Props (dolls, bags, etc.)"
+              }
+            ]
+          },
+          {
+            "title": "Animal Parts",
+            "items": [
+              {
+                "name": "Animal ears + tail"
+              },
+              {
+                "name": "Wings"
+              }
+            ]
+          },
+          {
+            "title": "Other",
+            "items": [
+              {
+                "name": "Additional revision round"
+              },
+              {
+                "name": "Public reveal 60 days after production"
+              }
+            ]
+          }
         ]
       },
       "information": {
         "process": [
-          {"title": "Inquiry & Consultation", "description": "We review your request and PSD parts to discuss the project scope."},
-          {"title": "Quote & Reservation", "description": "You receive a final quote and timeline before payment and booking."},
-          {"title": "Rigging & Feedback", "description": "I rig the face, head and body, sharing progress for review and revisions."},
-          {"title": "Delivery & Setup", "description": "Your VTube Studio-ready files are delivered with setup guidance."}
+          {
+            "title": "Inquiry & Consultation",
+            "description": "I review your request and the PSD part separation to discuss the scope of work."
+          },
+          {
+            "title": "Quote & Reservation",
+            "description": "I provide the final quote and production schedule before arranging payment and booking."
+          },
+          {
+            "title": "Rigging & Review",
+            "description": "I rig the face, head, and body, then incorporate feedback and revisions during progress reviews."
+          },
+          {
+            "title": "Completion & Delivery",
+            "description": "I deliver the VTube Studio-ready model files and provide setup instructions."
+          }
         ],
         "notices": [
           {
             "title": "Inquiry / Quote",
             "items": [
-              "Before starting, I review the PSD parts and your requested options.",
-              "Please provide the **illustrator's information** so I can communicate with them during the project and credit them in a future SHOWCASE.",
-              "I may decline a commission depending on the character design or art style.",
-              "The final price and schedule will be provided individually after reviewing the materials.",
-              "Your reservation is confirmed only after consultation and payment are completed.",
-              "If you cancel **after your booking is confirmed but before work begins**, **10% of your payment is deducted as a cancellation fee and the remaining 90% is refunded**."
+              "Before work begins, I check the PSD part separation and your requested options.",
+              "Please provide the **illustrator’s information** so I can communicate with them during production and create a future SHOWCASE.",
+              "I may decline a commission depending on the character design or preferred art style.",
+              "The final price and schedule will be provided individually after reviewing your materials.",
+              "A reservation is confirmed only after consultation and payment are completed.",
+              "If you cancel **after your reservation is confirmed but before work begins**, **10% of the payment will be deducted as a cancellation fee and the remaining 90% will be refunded**."
             ]
           },
           {
             "title": "Payment / Production",
             "items": [
-              "Payments are accepted by **bank transfer** or **PayPal**.",
-              "If you cancel **after work starts but before head rigging is completed**, **20–50% of the payment is refunded depending on progress**. **No refunds are available once head rigging is completed.**",
-              "Up to **2 rounds of revisions** are included. Additional revisions incur extra fees.",
+              "Payment is accepted by **bank transfer** or **PayPal**.",
+              "If you cancel **after work begins but before head rigging is completed**, **only 20–50% of the payment will be refunded, depending on progress**. **No refunds are available after head rigging is completed.**",
+              "Up to **2 rounds of revisions** are included during production. Additional revisions incur separate fees.",
               "The final Live2D model files (**.moc3, .json, .png**) will be delivered by email or another method you prefer.",
               "The editable **.cmo3 source file is not provided.**"
             ]
@@ -372,121 +632,381 @@
             "title": "After Delivery",
             "items": [
               "Completed work will be posted on my social media (YouTube and X/Twitter) for promotional purposes.",
-              "When using my rigged model on social media, please credit **@Eryn0123**.",
-              "**Reverse engineering, extracting, unauthorized resale, modification, or redistribution of model files without prior consent is prohibited.**",
-              "Please obtain **my permission first** before sharing or selling the rigging files to anyone else."
+              "Please credit **@Eryn0123** when using a model rigged by me on social media.",
+              "**Reverse engineering, extracting, reselling without authorization, making derivative modifications, or distributing model files without my prior consent is strictly prohibited.**",
+              "Please obtain **my permission first** before sharing or selling rigging files to others."
             ]
           }
         ]
       },
       "contact": {
-        "description": "Have a character you want to bring to life?\nFeel free to reach out with commissions or questions.",
-        "note": "I'll contact you after reviewing your request. Submitting the form does not confirm a booking.",
-        "privacyText": "I agree to the collection of my name, email address, and message solely to respond to this inquiry."
+        "description": "Have a character you would like to bring to life?\nFeel free to contact me about commissions or any questions.",
+        "note": "I will contact you using the details you provide after reviewing your request. Submitting the form alone does not confirm a reservation.",
+        "privacyText": "I agree to the collection and use of my nickname, email address, and inquiry details for the purpose of responding to my inquiry."
       }
     },
     "ja": {
       "hero": {
-        "intro": "はじめまして！Live2DモデラーのEryn（エリン）です。\nキャラクターの個性を大切に、自然で愛らしい動きを制作しています。",
-        "event": {"label": "LD全身リギング10万ウォン割引中"}
+        "intro": "こんにちは！Live2DリガーのEryn（エリン）です。\nキャラクターの個性を大切にしながら、自然で愛らしい動きを制作しています。",
+        "event": {
+          "label": "LD全身リギング 10万ウォン割引中"
+        }
       },
       "portfolio": {
-        "description": "一人ひとりのキャラクターの個性を活かしたLive2Dショーケースです。",
-        "works": [{}, {"title": "ヨルネ・マノン"}, {}]
+        "description": "キャラクター一人ひとりの個性を活かして制作したLive2Dショーケースです。",
+        "works": [
+          {},
+          {},
+          {}
+        ]
       },
       "samples": {
         "categories": [
-          {"label": "自然な動き", "description": "全体の動きやキャラクターの自然な反応をご覧いただけます。", "videos": [
-            {"title": "自然な動き 01"}, {"title": "自然な動き 02"}, {"title": "自然な動き 03"},
-            {"title": "自然な動き 04"}, {"title": "自然な動き 05"}, {"title": "自然な動き 06"}
-          ]},
-          {"label": "顔の表情", "description": "iOSトラッキングとVBridgerを活用した繊細な表情表現です。", "videos": [
-            {"title": "顔の表情 01"}, {"title": "顔の表情 02"}, {"title": "顔の表情 03"}
-          ]},
-          {"label": "物理演算", "description": "衣装やアクセサリーの自然な揺れを確認できます。", "videos": [
-            {"title": "カーディガン＆スカート"}, {"title": "衣装アクセサリー"}, {"title": "リボン＆スカート"}
-          ]},
-          {"label": "XYZの動き", "description": "X・Y・Z軸方向の動きのサンプルです。", "videos": [
-            {"title": "X軸の動き"}, {"title": "Y軸の動き"}, {"title": "Z軸の動き"}
-          ]},
-          {"label": "ちび(SD)変身", "description": "制作したちびキャラへの変身機能をご覧いただけます。", "videos": [{"title": "ちびキャラ変身"}]}
-        ]
-      },
-      "saleModels": {
-        "description": "イラストとLive2Dモデリングが完成した、一点限りの販売モデルです。画像や機能をご覧ください。",
-        "items": [
           {
-            "id": "mint-cat-girl", "subtitle": "ミント猫の女の子 Live2Dモデル", "status": "販売終了", "badge": "一点限り", "priceNote": "イラスト＋モデリング SET",
-            "features": ["VBridgerトラッキング対応", "表情5種＋目の表情3種", "衣装ON / OFF＋手の切り替え", "しっぽ機能＋ちびキャラ変身"],
-            "actionLabel": "DMで購入相談",
-            "images": [
-              {"alt": "Mint Cat Girl メイン画像", "caption": "メイン画像"},
-              {"alt": "Mint Cat Girl 表情プレビュー", "caption": "表情プレビュー"},
-              {"alt": "Mint Cat Girl 表情セット1", "caption": "表情セット 01"},
-              {"alt": "Mint Cat Girl 表情セット2", "caption": "表情セット 02"},
-              {"alt": "Mint Cat Girl 衣装・手の切り替え", "caption": "衣装＆手の切り替え"},
-              {"alt": "Mint Cat Girl しっぽの動き", "caption": "しっぽ機能"},
-              {"alt": "Mint Cat Girl ちびキャラ変身", "caption": "ちびキャラ変身"}
+            "label": "自由な動き",
+            "description": "全体的な動きやキャラクターの自然な反応をご覧いただけます。",
+            "videos": [
+              {
+                "title": "自由な動き 01"
+              },
+              {
+                "title": "自由な動き 02"
+              },
+              {
+                "title": "自由な動き 03"
+              },
+              {
+                "title": "自由な動き 04"
+              },
+              {
+                "title": "自由な動き 05"
+              },
+              {
+                "title": "自由な動き 06"
+              }
             ]
           },
           {
-            "id": "velvet-rose-vampire", "subtitle": "ヴァンパイア貴族風 Live2Dモデル", "status": "販売中", "badge": "一点限り", "priceNote": "イラスト＋モデリング SET",
-            "features": ["VBridgerトラッキング対応", "表情4種＋追加の顔パーツ", "髪型2種＋追加の腕パーツ", "体を前に乗り出す動き"],
-            "actionLabel": "DMで購入相談",
+            "label": "顔のディテール",
+            "description": "iOSフェイシャルトラッキングとVBridgerを活用した、繊細な顔の動きです。",
+            "videos": [
+              {
+                "title": "顔の表情 01"
+              },
+              {
+                "title": "顔の表情 01"
+              },
+              {
+                "title": "顔の表情 02"
+              },
+              {
+                "title": "顔の表情 03"
+              },
+              {
+                "title": "メガネの動き"
+              }
+            ]
+          },
+          {
+            "label": "物理演算のディテール",
+            "description": "衣装やアクセサリーの自然な物理演算による動きをご覧いただけます。",
+            "videos": [
+              {
+                "title": "リボン＆スカート"
+              },
+              {
+                "title": "カーディガン＆スカート"
+              },
+              {
+                "title": "衣装アクセサリー"
+              },
+              {
+                "title": "ゲームパッド"
+              }
+            ]
+          },
+          {
+            "label": "XYZの動き",
+            "description": "X・Y・Z軸方向の動きのサンプルです。",
+            "videos": [
+              {
+                "title": "X軸の動き"
+              },
+              {
+                "title": "Y軸の動き"
+              },
+              {
+                "title": "Z軸の動き"
+              }
+            ]
+          },
+          {
+            "label": "ちび（SD）変換",
+            "description": "制作したちびキャラへの変換機能をご覧いただけます。",
+            "videos": [
+              {
+                "title": "ちびキャラ変換"
+              }
+            ]
+          }
+        ]
+      },
+      "saleModels": {
+        "description": "イラストとLive2Dリギングが完成した、1名様限定の販売用完成モデルです。画像や機能をご覧ください。",
+        "items": [
+          {
+            "id": "velvet-rose-vampire",
+            "subtitle": "ヴァンパイア貴族をコンセプトにしたLive2Dモデル",
+            "status": "販売中",
+            "badge": "1名様限定販売",
+            "priceNote": "イラスト＋リギング SET",
+            "features": [
+              "VBridgerトラッキング対応",
+              "表情4種＋追加の顔パーツ",
+              "髪型2種＋追加の腕パーツ",
+              "体を前に乗り出す動き"
+            ],
+            "actionLabel": "購入についてDMで問い合わせる",
             "images": [
-              {"alt": "Velvet Rose Vampire メイン画像", "caption": "メイン画像"},
-              {"alt": "Velvet Rose Vampire 表情プレビュー", "caption": "表情プレビュー"},
-              {"alt": "Velvet Rose Vampire 表情セット1", "caption": "表情セット 01"},
-              {"alt": "Velvet Rose Vampire 表情セット2", "caption": "表情セット 02"},
-              {"alt": "Velvet Rose Vampire 髪型の切り替え", "caption": "髪型の切り替え"},
-              {"alt": "Velvet Rose Vampire 前傾姿勢と追加の腕パーツ", "caption": "前傾姿勢・腕パーツ"}
+              {
+                "alt": "Velvet Rose Vampire メイン画像",
+                "caption": "メイン画像"
+              },
+              {
+                "alt": "Velvet Rose Vampire 表情プレビュー",
+                "caption": "表情プレビュー"
+              },
+              {
+                "alt": "Velvet Rose Vampire 感情表情セット1",
+                "caption": "感情表情 01"
+              },
+              {
+                "alt": "Velvet Rose Vampire 感情表情セット2",
+                "caption": "感情表情 02"
+              },
+              {
+                "alt": "Velvet Rose Vampire 髪型の切り替え",
+                "caption": "髪型の切り替え"
+              },
+              {
+                "alt": "Velvet Rose Vampire 前傾姿勢と追加の腕パーツ",
+                "caption": "前傾姿勢・腕パーツ"
+              }
             ]
           }
         ]
       },
       "pricing": {
-        "description": "リギングの種類ごとの基本料金・標準仕様・追加オプションをご案内します。",
-        "notice": "表示価格は基本料金です。PSDのパーツ分けや制作難易度、追加オプションによって最終お見積もりは変動します。",
+        "description": "リギングの種類ごとの基本料金と、含まれる機能をご案内します。",
+        "notice": "表示価格は基本作業の料金です。PSDのパーツ分け、制作難易度、追加オプションによって最終お見積もりが変わる場合があります。",
         "plans": [
-          {"description": "キャラクター全身の自然で豊かな動きを制作します。", "categories": [
-            {"title": "顔・表情", "items": ["まばたき＋瞳の物理演算", "瞳のXY移動", "眉の上下・角度・変形", "口の形12点", "基本表情3種"]},
-            {"title": "動き・物理演算", "items": ["頭のXYZ移動と物理演算", "体のXYZ移動と物理演算", "髪の物理演算", "衣装・アクセサリーの物理演算"]},
-            {"title": "基本機能", "items": ["基本の呼吸", "基本衣装・アクセサリーのON/OFF切り替え"]}
-          ]},
-          {"description": "上半身の細やかな表情や動きを中心に制作します。", "categories": [
-            {"title": "顔・表情", "items": ["まばたき＋瞳の物理演算", "瞳のXY移動", "眉の上下・角度・変形", "口の形12点", "基本表情3種"]},
-            {"title": "動き・物理演算", "items": ["頭のXYZ移動と物理演算", "体のXYZ移動と物理演算", "髪の物理演算", "衣装・アクセサリーの物理演算"]},
-            {"title": "基本機能", "items": ["基本の呼吸", "基本衣装・アクセサリーのON/OFF切り替え"]}
-          ]},
-          {"description": "ちびキャラらしい、もちもちでかわいい動きを制作します。", "categories": [
-            {"title": "顔・表情", "items": ["まばたき＋瞳の物理演算", "瞳のXY移動", "眉の上下・角度・変形", "口の形9点", "基本表情3種"]},
-            {"title": "動き・物理演算", "items": ["頭のXYZ移動と物理演算", "体のXYZ移動と物理演算", "髪の物理演算", "衣装・アクセサリーの物理演算"]}
-          ]}
+          {
+            "name": "LD全身リギング",
+            "description": "キャラクター全身の自然で豊かな動きを制作します。",
+            "categories": [
+              {
+                "title": "顔・表情",
+                "items": [
+                  "まばたき＋瞳孔の物理演算",
+                  "目のXY移動",
+                  "眉の上下・角度・変形",
+                  "口の形12点",
+                  "感情表現3種"
+                ]
+              },
+              {
+                "title": "動き・物理演算",
+                "items": [
+                  "頭のXYZ移動と物理演算",
+                  "体のXYZ移動と物理演算",
+                  "髪の物理演算",
+                  "衣装・アクセサリーの物理演算"
+                ]
+              },
+              {
+                "title": "基本機能",
+                "items": [
+                  "基本の呼吸",
+                  "基本衣装・アクセサリーのON/OFF切り替え"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LD半身リギング",
+            "description": "上半身の表現を中心に、繊細な表情と動きを制作します。",
+            "categories": [
+              {
+                "title": "顔・表情",
+                "items": [
+                  "まばたき＋瞳孔の物理演算",
+                  "目のXY移動",
+                  "眉の上下・角度・変形",
+                  "口の形12点",
+                  "感情表現3種"
+                ]
+              },
+              {
+                "title": "動き・物理演算",
+                "items": [
+                  "頭のXYZ移動と物理演算",
+                  "体のXYZ移動と物理演算",
+                  "髪の物理演算",
+                  "衣装・アクセサリーの物理演算"
+                ]
+              },
+              {
+                "title": "基本機能",
+                "items": [
+                  "基本の呼吸",
+                  "基本衣装・アクセサリーのON/OFF切り替え"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SD全身リギング",
+            "description": "弾むような、もちもちとしたSDキャラクターのかわいい動きを制作します。",
+            "categories": [
+              {
+                "title": "顔・表情",
+                "items": [
+                  "まばたき＋瞳孔の物理演算",
+                  "目のXY移動",
+                  "眉の上下・角度・変形",
+                  "口の形9点",
+                  "感情表現3種"
+                ]
+              },
+              {
+                "title": "動き・物理演算",
+                "items": [
+                  "頭のXYZ移動と物理演算",
+                  "体のXYZ移動と物理演算",
+                  "髪の物理演算",
+                  "衣装・アクセサリーの物理演算"
+                ]
+              }
+            ]
+          }
         ],
         "addons": [
-          {"title": "髪・衣装", "items": [{"name": "追加ヘア［シンプル］"}, {"name": "追加ヘア［複雑］"}, {"name": "追加衣装［シンプル］"}, {"name": "追加衣装［複雑］"}]},
-          {"title": "表情・ポーズ", "items": [{"name": "追加表情［シンプル］"}, {"name": "アニメーション表情"}, {"name": "前に乗り出す動き（ガチ恋）"}, {"name": "ちびキャラ（SD）変身"}]},
-          {"title": "iOSフェイシャル", "items": [{"name": "頬ふくらませ"}, {"name": "舌出し"}, {"name": "口X"}, {"name": "VBridger"}]},
-          {"title": "追加パーツ", "items": [{"name": "腕パーツ［シンプル］"}, {"name": "腕パーツ［複雑］"}, {"name": "小物（ぬいぐるみ・バッグなど）"}]},
-          {"title": "動物パーツ", "items": [{"name": "動物の耳＋しっぽ"}, {"name": "翼"}]},
-          {"title": "その他", "items": [{"name": "追加修正回数"}, {"name": "完成から60日後に公開"}]}
+          {
+            "title": "髪・衣装",
+            "items": [
+              {
+                "name": "追加ヘア［シンプル］"
+              },
+              {
+                "name": "追加ヘア［複雑］"
+              },
+              {
+                "name": "追加衣装［シンプル］"
+              },
+              {
+                "name": "追加衣装［複雑］"
+              }
+            ]
+          },
+          {
+            "title": "表情・ポーズ",
+            "items": [
+              {
+                "name": "追加表情［シンプル］"
+              },
+              {
+                "name": "追加表情［アニメーション］"
+              },
+              {
+                "name": "ガチ恋（前に乗り出す動き）"
+              },
+              {
+                "name": "ちびキャラ（SD）変換"
+              }
+            ]
+          },
+          {
+            "title": "iOSフェイシャル",
+            "items": [
+              {
+                "name": "頬を膨らませる"
+              },
+              {
+                "name": "舌を出す"
+              },
+              {
+                "name": "口のX形"
+              },
+              {
+                "name": "VBridger"
+              }
+            ]
+          },
+          {
+            "title": "追加パーツ",
+            "items": [
+              {
+                "name": "腕パーツ［シンプル］"
+              },
+              {
+                "name": "腕パーツ［複雑］"
+              },
+              {
+                "name": "小物（ぬいぐるみ・バッグなど）"
+              }
+            ]
+          },
+          {
+            "title": "動物パーツ",
+            "items": [
+              {
+                "name": "動物の耳＋しっぽ"
+              },
+              {
+                "name": "翼"
+              }
+            ]
+          },
+          {
+            "title": "その他",
+            "items": [
+              {
+                "name": "追加修正1回"
+              },
+              {
+                "name": "制作から60日後に公開"
+              }
+            ]
+          }
         ]
       },
       "information": {
         "process": [
-          {"title": "お問い合わせ・相談", "description": "ご希望内容とPSDパーツの状態を確認し、制作範囲をご相談します。"},
-          {"title": "お見積もり・予約", "description": "最終料金と制作スケジュールをご案内し、お支払いと予約を進めます。"},
-          {"title": "リギング・確認", "description": "顔・頭・体のリギングを進め、途中確認と修正を行います。"},
-          {"title": "完成・納品", "description": "VTube Studio用のモデルデータを納品し、設定方法をご案内します。"}
+          {
+            "title": "お問い合わせ・ご相談",
+            "description": "ご依頼内容とPSDパーツの状態を確認し、制作範囲についてご相談します。"
+          },
+          {
+            "title": "お見積もり・ご予約",
+            "description": "最終料金と制作スケジュールをご案内した後、お支払いとご予約を進めます。"
+          },
+          {
+            "title": "リギング・ご確認",
+            "description": "顔・頭・体のリギングを進め、途中確認でいただいたご意見や修正内容を反映します。"
+          },
+          {
+            "title": "完成・納品",
+            "description": "VTube Studioでご利用いただけるモデルファイルを納品し、設定方法をご案内します。"
+          }
         ],
         "notices": [
           {
             "title": "お問い合わせ・お見積もり",
             "items": [
-              "制作前にPSDパーツの状態とご希望のオプションを確認します。",
-              "制作中のイラストレーター様との連絡や、後日のSHOWCASE制作のため、**イラストレーター様の情報**を必ずお知らせください。",
-              "キャラクターデザインや絵柄によっては、ご依頼をお受けできない場合があります。",
-              "最終料金とスケジュールは資料を確認した後、個別にご案内します。",
+              "制作前にPSDのパーツ分けの状態と、ご希望のオプションを確認します。",
+              "制作中のイラストレーター様とのやり取りや、今後のSHOWCASE制作のため、**イラストレーター様の情報**を必ずお知らせください。",
+              "キャラクターデザインや絵柄のご希望によっては、ご依頼をお受けできない場合があります。",
+              "最終料金とスケジュールは資料確認後、個別にご案内します。",
               "ご予約はご相談とお支払いの手続きが完了した時点で確定します。",
               "予約確定後、**制作開始前**にキャンセルされる場合、**お支払い金額の10%をキャンセル料として差し引き、残りの90%を返金**します。"
             ]
@@ -494,28 +1014,28 @@
           {
             "title": "お支払い・制作",
             "items": [
-              "お支払いは銀行振込または**PayPal**にてお願いいたします。",
-              "**制作開始後から頭部のリギングが完了する前まで**のキャンセルは、進捗状況に応じて**お支払い金額の20〜50%のみ返金**します。**頭部のリギング完了後は返金できません。**",
-              "修正は**最大2回**まで対応します。追加修正には別途料金が発生します。",
-              "完成したLive2Dモデルのファイル（**.moc3、.json、.png**）は、メールまたはご希望の方法でお渡しします。",
+              "お支払いは**銀行振込**または**PayPal**にて承ります。",
+              "**制作開始後から頭部のリギング完了前まで**にキャンセルされる場合、進捗状況に応じて**お支払い金額の20～50%のみ返金**します。**頭部のリギング完了後は返金できません。**",
+              "制作中の修正は**最大2回**まで対応します。追加修正には別途料金が発生します。",
+              "完成したLive2Dモデルファイル（**.moc3、.json、.png**）は、メールまたはご希望の方法でお渡しします。",
               "編集可能な**.cmo3ファイルは提供していません。**"
             ]
           },
           {
-            "title": "納品後のご案内",
+            "title": "制作完了後",
             "items": [
               "完成作品は宣伝目的で私のSNS（YouTube、X/Twitter）に掲載します。",
               "SNSで私がリギングしたモデルを使用する際は、**@Eryn0123**のクレジット表記をお願いします。",
-              "事前の許可なくモデルデータをリバースエンジニアリング・抽出・無断販売・二次改変・再配布する行為は禁止しています。",
-              "リギングデータを第三者に共有・販売する場合は、事前に**私の許可を得てください。**"
+              "**制作者の事前の同意なく、モデルファイルをリバースエンジニアリング・抽出・無断販売・二次改変・配布する行為は一切禁止しています。**",
+              "リギングファイルを他の方に共有・販売する場合は、事前に**私の許可を得てください。**"
             ]
           }
         ]
       },
       "contact": {
-        "description": "一緒に動かしたいキャラクターはいますか？\n制作のご依頼やご質問はお気軽にお問い合わせください。",
-        "note": "内容確認後、ご記入いただいた連絡先へ個別にご案内します。フォーム送信のみでは予約確定となりません。",
-        "privacyText": "お問い合わせへの返信のため、名前・メールアドレス・お問い合わせ内容を収集・利用することに同意します。"
+        "description": "一緒に動かしてみたいキャラクターはいますか？\n制作のご依頼やご質問は、お気軽にお問い合わせください。",
+        "note": "お申し込み内容を確認後、ご記入いただいた連絡先へ個別にご案内します。フォームの送信だけではご予約は確定しません。",
+        "privacyText": "お問い合わせへの返信のため、ニックネーム・メールアドレス・お問い合わせ内容を収集・利用することに同意します。"
       }
     }
   }
